@@ -1,0 +1,11 @@
+what are the types of data?
+1. numeric
+ a. discrete -> whole numbers (must start with 0) (with in a range)
+ b. continuous -> salary, weather, marks
+
+2. categorical
+ a. nominal -> category which can be compared
+ b. ordinal -> category which cannot be compared
+
+what are data types?
+int, float, string, Boolean, none
